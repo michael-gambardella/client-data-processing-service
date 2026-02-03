@@ -1,0 +1,6 @@
+target-version = "py311"
+line-length = 100
+exclude = [".git", "__pycache__", ".venv", "alembic"]
+
+[lint]
+select = ["E", "F", "I", "N", "W", "UP"]
