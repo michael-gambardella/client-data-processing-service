@@ -42,7 +42,7 @@ def custom_openapi():
             "type": "apiKey",
             "in": "header",
             "name": "X-API-Key",
-            "description": "Use your write key (e.g. from .env API_KEY_WRITE) to try POST/PUT; read key for GET.",
+            "description": "Write key for POST/PUT; read key for GET (e.g. from .env).",
         }
     }
     openapi_schema["security"] = [{"ApiKeyAuth": []}]
